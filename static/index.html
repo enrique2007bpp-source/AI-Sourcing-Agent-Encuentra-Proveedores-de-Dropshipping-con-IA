@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sourcing Agent - Dropshipping</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="m21 21-4.35-4.35"/>
+                            <path d="M11 8v6M8 11h6"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1>AI Sourcing Agent</h1>
+                        <span class="subtitle">Encuentra proveedores de dropshipping inteligentemente</span>
+                    </div>
+                </div>
+                <div class="header-status">
+                    <span class="status-dot"></span>
+                    <span>Online</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Zona de chat / resultados -->
+        <main class="chat-area" id="chatArea">
+            <!-- Mensaje de bienvenida -->
+            <div class="message system-message">
+                <div class="message-avatar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Z"/>
+                        <path d="M12 16v-4M12 8h.01"/>
+                    </svg>
+                </div>
+                <div class="message-content">
+                    <p><strong>Bienvenido al AI Sourcing Agent</strong></p>
+                    <p>Describe el producto que quieres vender y el mercado objetivo. Yo buscaré, evaluaré y te recomendaré los mejores proveedores de dropshipping.</p>
+                    <div class="example-queries">
+                        <p class="examples-title">Ejemplos de consultas:</p>
+                        <button class="example-btn" onclick="usarEjemplo(this)">Quiero vender mochilas en Europa</button>
+                        <button class="example-btn" onclick="usarEjemplo(this)">Busco proveedores de auriculares bluetooth baratos</button>
+                        <button class="example-btn" onclick="usarEjemplo(this)">Necesito dropshipping de productos de belleza para USA</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Input area -->
+        <footer class="input-area">
+            <form id="queryForm" onsubmit="enviarConsulta(event)">
+                <div class="input-wrapper">
+                    <input
+                        type="text"
+                        id="queryInput"
+                        placeholder="Describe tu idea de producto... (ej: quiero vender gadgets de cocina en Europa)"
+                        autocomplete="off"
+                        maxlength="500"
+                    >
+                    <button type="submit" id="sendBtn" title="Enviar consulta">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="input-hint">
+                    Pulsa Enter para enviar. Incluye producto, mercado y preferencias para mejores resultados.
+                </div>
+            </form>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
